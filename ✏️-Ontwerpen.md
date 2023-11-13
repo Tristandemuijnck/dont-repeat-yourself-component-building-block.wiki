@@ -1,0 +1,1 @@
+Voor de ontwerpfase ben ik begonnen met het maken van een morphological chart.
