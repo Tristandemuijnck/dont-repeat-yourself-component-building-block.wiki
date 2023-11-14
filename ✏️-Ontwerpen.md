@@ -13,6 +13,12 @@ Ik heb gekozen voor de volgende configuratie van elementen:
 
 <img src="https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/assets/43402897/d592e14f-e890-49ad-8f68-ac78c7996722" width=600>
 
-
-
 # Breakdown schets
+Ik ben vervolgens aan de slag gegaan met het maken van breakdown schetsen voor het gekozen design. Dit heb ik gedaan volgens 3 verschillende categorieen: HTML, CSS en JavaScript.
+
+## HTML breakdown
+De HTML breakdown schets ziet er als volgt uit:
+
+<img src="https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/assets/43402897/d51e6250-acf1-42ae-9f3b-3251969f9554" width=600>
+
+
