@@ -25,6 +25,8 @@ Ik maak gebruik van semantische html elementen om te zorgen voor een toegankelij
 
 Ook houd ik rekening met responsiveness. Dit doe ik door gebruik te maken van een single-column layout. Zo kan het formulier op zowel mobile als desktop gebruikt worden.
 
+Progressive enchancement pas ik toe bij de input velden waar het type "file" is. Hier kan ik dan een preview plaatsen van het ingevoerde bestand en de grootte hiervan.
+
 ## CSS & JS breakdown
 De CSS breakdown ziet er als volgt uit:
 
