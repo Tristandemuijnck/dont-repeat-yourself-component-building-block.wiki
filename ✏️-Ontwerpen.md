@@ -21,6 +21,8 @@ De HTML breakdown schets ziet er als volgt uit:
 
 <img src="https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/assets/43402897/a2feec3f-fe39-4e2b-8e5f-b0f0957b3088" width=600>
 
+Ik maak gebruik van semantische html elementen om te zorgen voor een toegankelijke structuur van de website. 
+
 ## CSS & JS breakdown
 De CSS breakdown ziet er als volgt uit:
 
