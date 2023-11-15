@@ -19,6 +19,13 @@ Ik ben vervolgens aan de slag gegaan met het maken van breakdown schetsen voor h
 ## HTML breakdown
 De HTML breakdown schets ziet er als volgt uit:
 
-<img src="https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/assets/43402897/d51e6250-acf1-42ae-9f3b-3251969f9554" width=600>
+<img src="https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/assets/43402897/a2feec3f-fe39-4e2b-8e5f-b0f0957b3088" width=600>
+
+## CSS & JS breakdown
+De CSS breakdown ziet er als volgt uit:
+
+<img src="https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/assets/43402897/8a3e6dfc-80b9-45bd-87f0-25354d11938d" width=600>
+
+Ik heb hierbij ook gelijk javascript gedaan, omdat dit enkel bij de button van toepassing is. 
 
 
