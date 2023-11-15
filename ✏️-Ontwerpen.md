@@ -23,6 +23,8 @@ De HTML breakdown schets ziet er als volgt uit:
 
 Ik maak gebruik van semantische html elementen om te zorgen voor een toegankelijke structuur van de website. 
 
+Ook houd ik rekening met responsiveness. Dit doe ik door gebruik te maken van een single-column layout. Zo kan het formulier op zowel mobile als desktop gebruikt worden.
+
 ## CSS & JS breakdown
 De CSS breakdown ziet er als volgt uit:
 
