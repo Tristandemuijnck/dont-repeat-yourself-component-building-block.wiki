@@ -44,6 +44,7 @@ Vervolgens zijn **Organisms** aan de beurt. Het maken van mijn component eindigt
 - Sidebar
 - Login form
 
+# Bronnen
 Ik heb hierbij gebruik gemaakt van de volgende bronnen om onderzoek te doen naar Atomic Design:
 - [UXDesign Bootcamp](https://bootcamp.uxdesign.cc/atomic-design-building-better-digital-products-piece-by-piece-8cd9eee04f44)
 - [Medium](https://medium.com/galaxy-ux-studio/principles-of-atomic-design-7b03a30c3cb6)
