@@ -149,3 +149,24 @@ Ook hier maak ik gebruik van variabelen om bijvoorbeeld de text van het label te
 	inputId="email"
 ></FormField>
 ```
+
+## Organisms 🌿
+Ten slotte ga ik het Login Form Organism maken. Deze Organism combineert, in het geval van de login form, een FormField Molecule en een Button Atom met elkaar. 
+
+```html
+<form action={formAction} method={formMethod} use:enchance={handleSubmit}>
+	<div class="form-content">
+		<FormField
+			iconSrc="/images/icons/email.svg"
+			labelFor="email"
+			labelText="Emailadres"
+			inputType="text"
+			inputPlaceholder="Vul hier uw emailadres in"
+			inputName="email"
+			inputId="email"
+		></FormField>
+	</div>
+
+	<Button btnType="text" btnText="Inloggen"></Button>
+</form>
+```
