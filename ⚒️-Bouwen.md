@@ -45,3 +45,11 @@ background-color: var(--btn-color, #1E1649);
 
 <img src="https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/assets/43402897/3218de12-dd9e-4ef8-a9ab-ee0cdc744299" width=300>
 
+Ten slotte heb ik een focus state toegevoegd om de toegankelijkheid te verbeteren. Deze volgt ook de bovenstaande regel van het toevoegen van een variabele en een fallback kleur.
+
+```css
+button:focus {
+        outline: var(--btn-focus, #F25379) solid 2px;
+    }
+```
+
