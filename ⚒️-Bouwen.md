@@ -20,7 +20,7 @@ Als eerste zijn de Atoms aan de beurt. Voor dit project bestaan de atoms uit:
 Zie [Atomic Design componenten](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/wiki/%E2%9C%8F%EF%B8%8F-Ontwerpen#atomic-design) voor een overzicht.
 
 ### Button
-Ik ben begonnen met het maken van het button component. Deze button zal worden gebruikt binnen een formulier, maar omdat dit een Atom betreft zal deze ook op andere plekken gebruikt moeten kunnen worden. Om dit voor elkaar te krijgen zorg ik dat er een aantal variabelen zijn binnen de button die door gebruikers van dit component aangepast kunnen worden door een prop mee te sturen met het component. 
+Ik ben begonnen met het maken van de Button Atom. Deze button zal worden gebruikt binnen een formulier, maar omdat dit een Atom betreft zal deze ook op andere plekken gebruikt moeten kunnen worden. Om dit voor elkaar te krijgen zorg ik dat er een aantal variabelen zijn binnen de button die door gebruikers van deze Atom aangepast kunnen worden door een prop mee te sturen met de Atom. 
 
 ```html
 // Button component
@@ -32,7 +32,7 @@ Ik ben begonnen met het maken van het button component. Deze button zal worden g
 
 <img src="https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/assets/43402897/ab80010d-ba48-4491-9b00-43f9c60ce08a" width=300>
 
-De styling van dit component bevat ook een aantal van deze variabelen om de kleur aan te kunnen passen. Dit doe ik met behulp van een var() met als tweede parameter de fallback kleur voor als er geen waarde wordt meegegeven.
+De styling van deze Atom bevat ook een aantal van deze variabelen om de kleur aan te kunnen passen. Dit doe ik met behulp van een var() met als tweede parameter de fallback kleur voor als er geen waarde wordt meegegeven.
 
 ```css
 /* Button component - <button> */
@@ -56,8 +56,10 @@ button:focus {
 
 Zie [Button Atom](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/commit/95d5c0065ca3db9dc5c033d0d4b5c3d5d76ae3c9) voor alle changes.
 
+***
+
 ### Icon
-Vervolgens ben ik aan de slag gegaan met het icon component. Hierbij is het vooral van belang dat de icons responsive zijn. Dit heb ik gedaan met een in te stellen width en een auto height op de wrapper om de image. Op de image zelf staat 100% width & height. 
+Vervolgens ben ik aan de slag gegaan met de Icon Atom. Hierbij is het vooral van belang dat de icons responsive zijn. Dit heb ik gedaan met een in te stellen width en een auto height op de wrapper om de image. Op de image zelf staat 100% width & height. 
 
 ```html
 // Icon component
@@ -83,3 +85,15 @@ img {
 
 De icons zijn decoratief en hebben dus geen alt tekst nodig. 
 
+***
+
+### Input field
+De volgende Atom waar ik aan ben gaan werken is het Input Field. Het input field zal onderdeel zijn van een formulier en zal samen met de label Atom een Molecule vormen voor een fieldset binnen het formulier. Ook binnen de input tag die ik voor deze Atom gebruik staan een paar variabele die aangepast kunnen worden door een parameter mee te geven aan de Atom. Denk hierbij aan het type, een placeholder, de name en de id van het input veld.
+
+```html
+// InputField Atom
+<input type="{inputType}" placeholder="{inputPlaceholder}" name="{inputName}" id="{inputId}">
+
+// +page.svelte
+<InputField inputType="text" inputPlaceholder="Vul hier uw emailadres in" inputName="email" inputId="email"></InputField>
+```
