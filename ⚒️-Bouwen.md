@@ -117,4 +117,32 @@ Nu alle Atoms gemaakt zijn kan ik beginnen aan de Molecules. In dit project gaat
 ### Form Field
 Ik begin bij het combineren van de Icon en Label Atom. Deze vormen samen 1 label voor het input field en moeten boven het input field komen te staan.
 
+Beide Atoms worden in een `<span>` gezet, omdat deze te gebruiken is voor styling. Zo kan ik een display flex op deze twee Atoms zetten en ze naast elkaar zetten.
 
+```html
+<span>
+    <Icon iconSrc="{iconSrc}" --icon-width="1.4rem"></Icon>
+    <Label labelFor="{labelFor}" labelText="{labelText}"></Label>
+</span>
+```
+
+```css
+span {
+    display: flex;
+    flex-direction: row;
+}
+```
+
+Ook hier maak ik gebruik van variabelen om bijvoorbeeld de text van het label te bepalen. Deze kan ik meesturen op de +page.svelte page waar het component wordt gebruikt.
+
+```html
+<FormField
+	iconSrc="/images/icons/email.svg"
+	labelFor="email"
+	labelText="Emailadres"
+	inputType="text"
+	inputPlaceholder="Vul hier uw emailadres in"
+	inputName="email"
+	inputId="email"
+></FormField>
+```
