@@ -151,7 +151,7 @@ Ook hier maak ik gebruik van variabelen om bijvoorbeeld de text van het label te
 ```
 
 ## Organisms 🌿
-Ten slotte ga ik het Login Form Organism maken. Deze Organism combineert, in het geval van de login form, een FormField Molecule en een Button Atom met elkaar. 
+Ten slotte ga ik het Login Form Organism maken. Deze Organism combineert, in het geval van de login form, een FormField Molecule en een Button Atom met elkaar.
 
 ```html
 <form action={formAction} method={formMethod} use:enchance={handleSubmit}>
@@ -170,3 +170,5 @@ Ten slotte ga ik het Login Form Organism maken. Deze Organism combineert, in het
 	<Button btnType="text" btnText="Inloggen"></Button>
 </form>
 ```
+
+Vervolgens wordt ook deze ingeladen in de `+page.svelte`.
