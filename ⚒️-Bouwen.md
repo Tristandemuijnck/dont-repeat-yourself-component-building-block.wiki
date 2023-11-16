@@ -1,4 +1,4 @@
-# Setup
+# Setup 🏗️
 De bouwfase is begonnen met het opzetten van de codebase. Ik zorg ervoor dat de juiste file structuur wordt gebruikt en ik installeer de laatste versie van Svelte.
 
 ```
@@ -6,10 +6,10 @@ npm create svelte@latest
 ```
 [Project Setup](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/commit/38af98ee71dd720fc0983dacdec22ed7eacdaed7)
 
-# Atomic Design Components
+# Atomic Design Components 🧬
 Na het opzetten van het project ga ik aan de slag met het maken van de verschillende components. Ik volg hierbij de Atomic Design richting. Dit zorgt ervoor dat ik elk apart element robuust kan coderen en dit zorgt ervoor dat ik elementen kan hergebruiken.
  
-## Atoms
+## Atoms ⚛️
 Als eerste zijn de Atoms aan de beurt. Voor dit project bestaan de atoms uit:
 
 - Button
