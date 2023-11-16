@@ -97,3 +97,5 @@ De volgende Atom waar ik aan ben gaan werken is het Input Field. Het input field
 // +page.svelte
 <InputField inputType="text" inputPlaceholder="Vul hier uw emailadres in" inputName="email" inputId="email"></InputField>
 ```
+
+Uiteraard zijn ook hier weer opties om de kleur aan te passen van bijvoorbeeld de border of de background-color van het inputfield.
