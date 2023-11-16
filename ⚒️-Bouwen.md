@@ -117,13 +117,16 @@ Nu alle Atoms gemaakt zijn kan ik beginnen aan de Molecules. In dit project gaat
 ### Form Field
 Ik begin bij het combineren van de Icon en Label Atom. Deze vormen samen 1 label voor het input field en moeten boven het input field komen te staan.
 
-Beide Atoms worden in een `<span>` gezet, omdat deze te gebruiken is voor styling. Zo kan ik een display flex op deze twee Atoms zetten en ze naast elkaar zetten.
+Beide Atoms worden in een `<span>` gezet, omdat deze te gebruiken is voor styling. Zo kan ik een display flex op deze twee Atoms zetten en ze naast elkaar zetten. Daaronder staat de InputField om zo het FormField compleet te maken.
 
 ```html
+// FormField Molecule
 <span>
     <Icon iconSrc="{iconSrc}" --icon-width="1.4rem"></Icon>
     <Label labelFor="{labelFor}" labelText="{labelText}"></Label>
 </span>
+
+<InputField inputType="{inputType}" inputPlaceholder="{inputPlaceholder}" inputName="{inputName}" inputId="{inputId}"></InputField>
 ```
 
 ```css
