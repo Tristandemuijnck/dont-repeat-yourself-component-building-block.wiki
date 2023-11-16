@@ -48,6 +48,7 @@ background-color: var(--btn-color, #1E1649);
 Ten slotte heb ik een focus state toegevoegd om de toegankelijkheid te verbeteren. Deze volgt ook de bovenstaande regel van het toevoegen van een variabele en een fallback kleur.
 
 ```css
+/* Button component */
 button:focus {
         outline: var(--btn-focus, #F25379) solid 2px;
     }
@@ -56,5 +57,29 @@ button:focus {
 Zie [Button Atom](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/commit/95d5c0065ca3db9dc5c033d0d4b5c3d5d76ae3c9) voor alle changes.
 
 ### Icon
-Vervolgens ben ik aan de slag gegaan met het icon component. Hierbij is het vooral van belang dat de icons responsive zijn, zodat ze groter worden als het scherm van de gebruiker groter wordt.
+Vervolgens ben ik aan de slag gegaan met het icon component. Hierbij is het vooral van belang dat de icons responsive zijn. Dit heb ik gedaan met een in te stellen width en een auto height op de wrapper om de image. Op de image zelf staat 100% width & height. 
+
+```html
+// Icon component
+<img src="/images/icons/{icon}" alt="">
+```
+
+```css
+.icon {
+    width: var(--icon-width, 0.8rem);
+    height: auto
+}
+
+img {
+    width: 100%;
+    height: 100%;
+}
+```
+
+```html
+// +page.svelte
+<Icon icon="arrow-right.svg" --icon-width="1.6rem"></Icon>
+```
+
+De icons zijn decoratief en hebben dus geen alt tekst nodig. 
 
