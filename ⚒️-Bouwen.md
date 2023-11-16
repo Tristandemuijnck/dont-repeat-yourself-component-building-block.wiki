@@ -53,3 +53,5 @@ button:focus {
     }
 ```
 
+Zie [Button Atom](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/commit/95d5c0065ca3db9dc5c033d0d4b5c3d5d76ae3c9) voor alle changes.
+
