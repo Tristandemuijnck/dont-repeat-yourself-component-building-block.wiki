@@ -1,0 +1,47 @@
+# Setup
+De bouwfase is begonnen met het opzetten van de codebase. Ik zorg ervoor dat de juiste file structuur wordt gebruikt en ik installeer de laatste versie van Svelte.
+
+```
+npm create svelte@latest
+```
+[Project Setup](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/commit/38af98ee71dd720fc0983dacdec22ed7eacdaed7)
+
+# Atomic Design Components
+Na het opzetten van het project ga ik aan de slag met het maken van de verschillende components. Ik volg hierbij de Atomic Design richting. Dit zorgt ervoor dat ik elk apart element robuust kan coderen en dit zorgt ervoor dat ik elementen kan hergebruiken.
+ 
+## Atoms
+Als eerste zijn de Atoms aan de beurt. Voor dit project bestaan de atoms uit:
+
+- Button
+- Icon
+- Input field
+- Label 
+
+Zie [Atomic Design componenten](https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/wiki/%E2%9C%8F%EF%B8%8F-Ontwerpen#atomic-design) voor een overzicht.
+
+### Button
+Ik ben begonnen met het maken van het button component. Deze button zal worden gebruikt binnen een formulier, maar omdat dit een Atom betreft zal deze ook op andere plekken gebruikt moeten kunnen worden. Om dit voor elkaar te krijgen zorg ik dat er een aantal variabelen zijn binnen de button die door gebruikers van dit component aangepast kunnen worden door een prop mee te sturen met het component. 
+
+```html
+// Button component
+<button type="{btnType}">{btnText}</button>
+
+// +page.svelte
+<Button btnType="text" btnText="Inloggen"></Button>
+```
+
+<img src="https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/assets/43402897/ab80010d-ba48-4491-9b00-43f9c60ce08a" width=300>
+
+De styling van dit component bevat ook een aantal van deze variabelen om de kleur aan te kunnen passen. Dit doe ik met behulp van een var() met als tweede parameter de fallback kleur voor als er geen waarde wordt meegegeven.
+
+```css
+/* Button component - <button> */
+background-color: var(--btn-color, #1E1649);
+```
+```html
+// +page.svelte
+<Button btnType="text" btnText="Inloggen" --btn-color="green"></Button>
+```
+
+<img src="https://github.com/Tristandemuijnck/dont-repeat-yourself-component-building-block/assets/43402897/3218de12-dd9e-4ef8-a9ab-ee0cdc744299" width=300>
+
