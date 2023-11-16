@@ -111,7 +111,7 @@ De laatste Atom van dit project is een Label. Het Label hoort bij een input fiel
 <Label labelFor="email" labelText="Emailadres"></Label>
 ```
 
-## Molecules
+## Molecules 🧩
 Nu alle Atoms gemaakt zijn kan ik beginnen aan de Molecules. In dit project gaat hem om een enkele Molecule, het FormField. Het FormField bestaat uit 3 Atoms, Icon, Label en InputField. 
 
 ### Form Field
